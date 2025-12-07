@@ -31,3 +31,4 @@ See example files.
 - Icons to indicate beam/frame configurations
 - Improved logic for passive cabinets to support pin rotations, whether via cable or cabinet connectors
 - More colors - some UI element to support dual colors per circuit
+- Hole position for single point hangs
