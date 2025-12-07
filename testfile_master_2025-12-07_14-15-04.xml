@@ -1,0 +1,265 @@
+<MasterXML>
+  <Metadata originalFile="testfile.bpt" exportDate="2025-12-07T19:15:04.793Z" unit="Metric"/>
+  <CabinetGroups>
+    <CabinetGroup index="0" name="Mains" collapsed="false">
+      <Cabinet index="0" name="PA SL" cabinetType="Line Source" collapsed="true" bypassed="false" installationType="Flown" verticalAngle="-5.5" horizontalAngle="0.0" bottomArrayPoint="(-1.3615361306915057, 12.631, 8.520193908259898)" frontLoad="523.106763479047" rearLoad="1293.8932365209528" hangingType="0" frameName="Beam Back Option 1 For VGt" reference1="(0.0, 13.0, 16.0)" reference2="(-0.9207414834896405, 13.0, 16.088657321081207)">
+        <Box index="0" type="VGt" zoneId="PA SL" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="0.0" sumAngle="-5.5" stackPin="true" powerColor="Brown" powerNumber="1" dataColor="Brown" dataNumber="1" analogColor="Brown" analogNumber="1" isDirect="true"/>
+        <Box index="1" type="VGt" zoneId="PA SL" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="2.0" sumAngle="-5.7" stackPin="true" powerColor="Brown" powerNumber="2" dataColor="Brown" dataNumber="2" analogColor="Brown" analogNumber="2" isDirect="true"/>
+        <Box index="2" type="VGt" zoneId="PA SL" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="1.0" sumAngle="-5.8" stackPin="true" powerColor="Brown" powerNumber="3" dataColor="Brown" dataNumber="3" analogColor="Brown" analogNumber="3" isDirect="true"/>
+        <Box index="3" type="VGt" zoneId="PA SL" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="1.0" sumAngle="-5.8999999999999995" stackPin="true" powerColor="Red" powerNumber="1" dataColor="Brown" dataNumber="4" analogColor="Brown" analogNumber="4" isDirect="true"/>
+        <Box index="4" type="VGt" zoneId="PA SL" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="2.0" sumAngle="-6.1" stackPin="true" powerColor="Red" powerNumber="2" dataColor="Brown" dataNumber="5" analogColor="Brown" analogNumber="5" isDirect="true"/>
+        <Box index="5" type="VGt" zoneId="PA SL" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="3.0" sumAngle="-6.8" stackPin="true" powerColor="Red" powerNumber="3" dataColor="Brown" dataNumber="6" analogColor="Brown" analogNumber="6" isDirect="true"/>
+        <Box index="6" type="VGt" zoneId="PA SL" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="2.0" sumAngle="-7.0" stackPin="true" powerColor="Orange" powerNumber="1" dataColor="Orange" dataNumber="1" analogColor="Orange" analogNumber="1" isDirect="true"/>
+        <Box index="7" type="VGt" zoneId="PA SL" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="2.0" sumAngle="-7.2" stackPin="true" powerColor="Orange" powerNumber="2" dataColor="Orange" dataNumber="2" analogColor="Orange" analogNumber="2" isDirect="true"/>
+        <Box index="8" type="VGt" zoneId="PA SL" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="2.0" sumAngle="-7.4" stackPin="true" powerColor="Orange" powerNumber="3" dataColor="Orange" dataNumber="3" analogColor="Orange" analogNumber="3" isDirect="true"/>
+        <Box index="9" type="VGt" zoneId="PA SL" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="2.0" sumAngle="-7.6000000000000005" stackPin="true" powerColor="Yellow" powerNumber="1" dataColor="Orange" dataNumber="4" analogColor="Orange" analogNumber="4" isDirect="true"/>
+        <Box index="10" type="VGt" zoneId="PA SL" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="3.0" sumAngle="-8.3" stackPin="true" powerColor="Yellow" powerNumber="2" dataColor="Orange" dataNumber="5" analogColor="Orange" analogNumber="5" isDirect="true"/>
+        <Box index="11" type="VGt" zoneId="PA SL" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="2.0" sumAngle="-8.5" stackPin="true" powerColor="Yellow" powerNumber="3" dataColor="Orange" dataNumber="6" analogColor="Orange" analogNumber="6" isDirect="true"/>
+        <Box index="12" type="VGt" zoneId="PA SL" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="3.0" sumAngle="-9.2" stackPin="true" powerColor="Green" powerNumber="1" dataColor="Green" dataNumber="1" analogColor="Green" analogNumber="1" isDirect="true"/>
+        <Box index="13" type="VGt" zoneId="PA SL" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="3.0" sumAngle="-9.899999999999999" stackPin="true" powerColor="Green" powerNumber="2" dataColor="Green" dataNumber="2" analogColor="Green" analogNumber="2" isDirect="true"/>
+        <Box index="14" type="VGt" zoneId="PA SL" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="3.0" sumAngle="-10.599999999999998" stackPin="true" powerColor="Green" powerNumber="3" dataColor="Green" dataNumber="3" analogColor="Green" analogNumber="3" isDirect="true"/>
+        <Box index="15" type="VGt" zoneId="PA SL" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="4.0" sumAngle="-11.799999999999997" stackPin="true" powerColor="Blue" powerNumber="1" dataColor="Green" dataNumber="4" analogColor="Green" analogNumber="4" isDirect="true"/>
+        <Box index="16" type="VGt" zoneId="PA SL" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="5.0" sumAngle="-13.899999999999997" stackPin="true" powerColor="Blue" powerNumber="2" dataColor="Green" dataNumber="5" analogColor="Green" analogNumber="5" isDirect="true"/>
+        <Box index="17" type="VGt" zoneId="PA SL" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="5.0" sumAngle="-16.299999999999997" stackPin="true" powerColor="Blue" powerNumber="3" dataColor="Green" dataNumber="6" analogColor="Green" analogNumber="6" isDirect="true"/>
+        <Box index="18" type="VGt" zoneId="PA SL" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="6.0" sumAngle="-20.199999999999996" stackPin="true" powerColor="Violet" powerNumber="1" dataColor="Violet" dataNumber="1" analogColor="Violet" analogNumber="1" isDirect="true"/>
+        <Box index="19" type="VGt" zoneId="PA SL" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="7.0" sumAngle="-26.199999999999996" stackPin="true" powerColor="Violet" powerNumber="2" dataColor="Violet" dataNumber="2" analogColor="Violet" analogNumber="2" isDirect="true"/>
+        <Box index="20" type="CS 10" zoneId="PA SL" polarity="false:PresetFileName = CS10 UH V6.0.preset" displayAngle="6.0" sumAngle="-29.699999999999996" stackPin="true" powerColor="Gold" powerNumber="1" dataColor="Violet" dataNumber="3" analogColor="Violet" analogNumber="3" isDirect="true"/>
+        <Box index="21" type="CS 10" zoneId="PA SL" polarity="false:PresetFileName = CS10 UH V6.0.preset" displayAngle="6.0" sumAngle="-35.699999999999996" stackPin="true" powerColor="Gold" powerNumber="2" dataColor="Violet" dataNumber="4" analogColor="Violet" analogNumber="4" isDirect="true"/>
+      </Cabinet>
+      <Cabinet index="1" name="PA SR" cabinetType="Line Source" collapsed="true" bypassed="true" installationType="Flown" verticalAngle="-5.5" horizontalAngle="-0.0" bottomArrayPoint="(-1.3615361306915057, -13.369, 8.520193908259898)" frontLoad="523.106763479047" rearLoad="1293.8932365209528" hangingType="0" frameName="Beam Back Option 1 For VGt" reference1="(0.0, -13.0, 16.0)" reference2="(-0.9207414834896405, -13.0, 16.088657321081207)">
+        <Box index="0" type="VGt" zoneId="PA SR" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="0.0" sumAngle="-5.5" stackPin="true" powerColor="Violet" powerNumber="1" dataColor="Violet" dataNumber="1" analogColor="Violet" analogNumber="1" isDirect="true"/>
+        <Box index="1" type="VGt" zoneId="PA SR" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="2.0" sumAngle="-5.7" stackPin="true" powerColor="Violet" powerNumber="2" dataColor="Violet" dataNumber="2" analogColor="Violet" analogNumber="2" isDirect="true"/>
+        <Box index="2" type="VGt" zoneId="PA SR" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="1.0" sumAngle="-5.8" stackPin="true" powerColor="Violet" powerNumber="3" dataColor="Violet" dataNumber="3" analogColor="Violet" analogNumber="3" isDirect="true"/>
+        <Box index="3" type="VGt" zoneId="PA SR" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="1.0" sumAngle="-5.8999999999999995" stackPin="true" powerColor="Violet" powerNumber="4" dataColor="Violet" dataNumber="4" analogColor="Violet" analogNumber="4" isDirect="true"/>
+        <Box index="4" type="VGt" zoneId="PA SR" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="2.0" sumAngle="-6.1" stackPin="false" powerColor="Violet" powerNumber="5" dataColor="Violet" dataNumber="5" analogColor="Violet" analogNumber="5" isDirect="true"/>
+        <Box index="5" type="VGt" zoneId="PA SR" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="3.0" sumAngle="-6.8" stackPin="true" powerColor="Brown" powerNumber="1" dataColor="Brown" dataNumber="1" analogColor="Brown" analogNumber="1" isDirect="true"/>
+        <Box index="6" type="VGt" zoneId="PA SR" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="2.0" sumAngle="-7.0" stackPin="true" powerColor="Brown" powerNumber="2" dataColor="Brown" dataNumber="2" analogColor="Brown" analogNumber="2" isDirect="true"/>
+        <Box index="7" type="VGt" zoneId="PA SR" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="2.0" sumAngle="-7.2" stackPin="true" powerColor="Brown" powerNumber="3" dataColor="Brown" dataNumber="3" analogColor="Brown" analogNumber="3" isDirect="true"/>
+        <Box index="8" type="VGt" zoneId="PA SR" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="2.0" sumAngle="-7.4" stackPin="true" powerColor="Brown" powerNumber="4" dataColor="Brown" dataNumber="4" analogColor="Brown" analogNumber="4" isDirect="true"/>
+        <Box index="9" type="VGt" zoneId="PA SR" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="2.0" sumAngle="-7.6000000000000005" stackPin="false" powerColor="Brown" powerNumber="5" dataColor="Brown" dataNumber="5" analogColor="Brown" analogNumber="5" isDirect="true"/>
+        <Box index="10" type="VGt" zoneId="PA SR" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="3.0" sumAngle="-8.3" stackPin="false" powerColor="Red" powerNumber="1" dataColor="Red" dataNumber="1" analogColor="Red" analogNumber="1" isDirect="true"/>
+        <Box index="11" type="VGt" zoneId="PA SR" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="2.0" sumAngle="-8.5" stackPin="false" powerColor="Red" powerNumber="2" dataColor="Red" dataNumber="2" analogColor="Red" analogNumber="2" isDirect="true"/>
+        <Box index="12" type="VGt" zoneId="PA SR" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="3.0" sumAngle="-9.2" stackPin="false" powerColor="Red" powerNumber="3" dataColor="Red" dataNumber="3" analogColor="Red" analogNumber="3" isDirect="true"/>
+        <Box index="13" type="VGt" zoneId="PA SR" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="3.0" sumAngle="-9.899999999999999" stackPin="false" powerColor="Red" powerNumber="4" dataColor="Red" dataNumber="4" analogColor="Red" analogNumber="4" isDirect="true"/>
+        <Box index="14" type="VGt" zoneId="PA SR" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="3.0" sumAngle="-10.599999999999998" stackPin="false" powerColor="Red" powerNumber="5" dataColor="Red" dataNumber="5" analogColor="Red" analogNumber="5" isDirect="true"/>
+        <Box index="15" type="VGt" zoneId="PA SR" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="4.0" sumAngle="-11.799999999999997" stackPin="false" powerColor="Orange" powerNumber="1" dataColor="Orange" dataNumber="1" analogColor="Orange" analogNumber="1" isDirect="true"/>
+        <Box index="16" type="VGt" zoneId="PA SR" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="5.0" sumAngle="-13.899999999999997" stackPin="false" powerColor="Orange" powerNumber="2" dataColor="Orange" dataNumber="2" analogColor="Orange" analogNumber="2" isDirect="true"/>
+        <Box index="17" type="VGt" zoneId="PA SR" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="5.0" sumAngle="-16.299999999999997" stackPin="false" powerColor="Orange" powerNumber="3" dataColor="Orange" dataNumber="3" analogColor="Orange" analogNumber="3" isDirect="true"/>
+        <Box index="18" type="VGt" zoneId="PA SR" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="6.0" sumAngle="-20.199999999999996" stackPin="false" powerColor="Orange" powerNumber="4" dataColor="Orange" dataNumber="4" analogColor="Orange" analogNumber="4" isDirect="true"/>
+        <Box index="19" type="VGt" zoneId="PA SR" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="7.0" sumAngle="-26.199999999999996" stackPin="false" powerColor="Orange" powerNumber="5" dataColor="Orange" dataNumber="5" analogColor="Orange" analogNumber="5" isDirect="true"/>
+        <Box index="20" type="CS 10" zoneId="PA SR" polarity="false:PresetFileName = CS10 UH V6.0.preset" displayAngle="6.0" sumAngle="-29.699999999999996" stackPin="false" powerColor="Orange" powerNumber="6" dataColor="Orange" dataNumber="6" analogColor="Orange" analogNumber="6" isDirect="true"/>
+        <Box index="21" type="CS 10" zoneId="PA SR" polarity="false:PresetFileName = CS10 UH V6.0.preset" displayAngle="6.0" sumAngle="-35.699999999999996" stackPin="false" powerColor="Orange" powerNumber="7" dataColor="Orange" dataNumber="7" analogColor="Orange" analogNumber="7" isDirect="true"/>
+      </Cabinet>
+    </CabinetGroup>
+    <CabinetGroup index="1" name="Outfills" collapsed="false">
+      <Cabinet index="0" name="Out L" cabinetType="Line Source" collapsed="true" bypassed="false" installationType="Flown" verticalAngle="11.0" horizontalAngle="40.0" bottomArrayPoint="(-0.3207450250089064, 29.353, 6.572943260004274)" frontLoad="1410.309068631551" rearLoad="662.190931368449" hangingType="0" frameName="Beam Front For VGt" reference1="(0.0, 30.0, 15.0)" reference2="(-0.9953699640159313, 30.0, 14.806519678688183)">
+        <Box index="0" type="VGt" zoneId="Out L" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="0.0" sumAngle="11.0" stackPin="true" powerColor="Blue" powerNumber="1" dataColor="Blue" dataNumber="1" analogColor="Blue" analogNumber="1" isDirect="true"/>
+        <Box index="1" type="VGt" zoneId="Out L" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="1.0" sumAngle="10.8" stackPin="true" powerColor="Blue" powerNumber="2" dataColor="Blue" dataNumber="2" analogColor="Blue" analogNumber="2" isDirect="true"/>
+        <Box index="2" type="VGt" zoneId="Out L" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="2.0" sumAngle="10.4" stackPin="true" powerColor="Blue" powerNumber="3" dataColor="Blue" dataNumber="3" analogColor="Blue" analogNumber="3" isDirect="true"/>
+        <Box index="3" type="VGt" zoneId="Out L" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="2.0" sumAngle="10.0" stackPin="true" powerColor="Brown" powerNumber="1" dataColor="Brown" dataNumber="1" analogColor="Brown" analogNumber="1" isDirect="true"/>
+        <Box index="4" type="VGt" zoneId="Out L" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="2.0" sumAngle="9.6" stackPin="true" powerColor="Brown" powerNumber="2" dataColor="Brown" dataNumber="2" analogColor="Brown" analogNumber="2" isDirect="true"/>
+        <Box index="5" type="VGt" zoneId="Out L" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="3.0" sumAngle="8.7" stackPin="true" powerColor="Brown" powerNumber="3" dataColor="Brown" dataNumber="3" analogColor="Brown" analogNumber="3" isDirect="true"/>
+        <Box index="6" type="VGt" zoneId="Out L" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="3.0" sumAngle="7.799999999999999" stackPin="true" powerColor="Red" powerNumber="1" dataColor="Red" dataNumber="1" analogColor="Red" analogNumber="1" isDirect="true"/>
+        <Box index="7" type="VGt" zoneId="Out L" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="3.0" sumAngle="6.899999999999999" stackPin="true" powerColor="Red" powerNumber="2" dataColor="Red" dataNumber="2" analogColor="Red" analogNumber="2" isDirect="true"/>
+        <Box index="8" type="VGt" zoneId="Out L" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="3.0" sumAngle="5.999999999999998" stackPin="true" powerColor="Red" powerNumber="3" dataColor="Red" dataNumber="3" analogColor="Red" analogNumber="3" isDirect="true"/>
+        <Box index="9" type="VGt" zoneId="Out L" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="3.0" sumAngle="5.099999999999998" stackPin="true" powerColor="Orange" powerNumber="1" dataColor="Orange" dataNumber="1" analogColor="Orange" analogNumber="1" isDirect="true"/>
+        <Box index="10" type="VGt" zoneId="Out L" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="3.0" sumAngle="4.1999999999999975" stackPin="true" powerColor="Orange" powerNumber="2" dataColor="Orange" dataNumber="2" analogColor="Orange" analogNumber="2" isDirect="true"/>
+        <Box index="11" type="VGt" zoneId="Out L" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="3.0" sumAngle="3.2999999999999976" stackPin="true" powerColor="Orange" powerNumber="3" dataColor="Orange" dataNumber="3" analogColor="Orange" analogNumber="3" isDirect="true"/>
+        <Box index="12" type="VGt" zoneId="Out L" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="3.0" sumAngle="2.3999999999999977" stackPin="true" powerColor="Yellow" powerNumber="1" dataColor="Yellow" dataNumber="1" analogColor="Yellow" analogNumber="1" isDirect="true"/>
+        <Box index="13" type="VGt" zoneId="Out L" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="3.0" sumAngle="1.4999999999999978" stackPin="true" powerColor="Yellow" powerNumber="2" dataColor="Yellow" dataNumber="2" analogColor="Yellow" analogNumber="2" isDirect="true"/>
+        <Box index="14" type="VGt" zoneId="Out L" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="3.0" sumAngle="0.5999999999999978" stackPin="true" powerColor="Yellow" powerNumber="3" dataColor="Yellow" dataNumber="3" analogColor="Yellow" analogNumber="3" isDirect="true"/>
+        <Box index="15" type="VGt" zoneId="Out L" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="4.0" sumAngle="-0.9000000000000022" stackPin="true" powerColor="Green" powerNumber="1" dataColor="Green" dataNumber="1" analogColor="Green" analogNumber="1" isDirect="true"/>
+        <Box index="16" type="VGt" zoneId="Out L" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="3.0" sumAngle="-1.8000000000000023" stackPin="true" powerColor="Green" powerNumber="2" dataColor="Green" dataNumber="2" analogColor="Green" analogNumber="2" isDirect="true"/>
+        <Box index="17" type="VGt" zoneId="Out L" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="4.0" sumAngle="-3.3000000000000025" stackPin="true" powerColor="Green" powerNumber="3" dataColor="Green" dataNumber="3" analogColor="Green" analogNumber="3" isDirect="true"/>
+        <Box index="18" type="VGt" zoneId="Out L" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="4.0" sumAngle="-4.8000000000000025" stackPin="true" powerColor="Violet" powerNumber="1" dataColor="Violet" dataNumber="1" analogColor="Violet" analogNumber="1" isDirect="true"/>
+        <Box index="19" type="VGt" zoneId="Out L" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="5.0" sumAngle="-7.200000000000003" stackPin="true" powerColor="Violet" powerNumber="2" dataColor="Violet" dataNumber="2" analogColor="Violet" analogNumber="2" isDirect="true"/>
+        <Box index="20" type="VGt" zoneId="Out L" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="5.0" sumAngle="-9.600000000000003" stackPin="true" powerColor="Violet" powerNumber="3" dataColor="Violet" dataNumber="3" analogColor="Violet" analogNumber="3" isDirect="true"/>
+        <Box index="21" type="VGt" zoneId="Out L" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="6.0" sumAngle="-13.500000000000004" stackPin="true" isDirect="true"/>
+        <Box index="22" type="VGt" zoneId="Out L" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="7.0" sumAngle="-19.500000000000004" stackPin="true" isDirect="true"/>
+        <Box index="23" type="VGt" zoneId="Out L" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="7.0" sumAngle="-25.500000000000004" stackPin="true" isDirect="true"/>
+      </Cabinet>
+      <Cabinet index="1" name="Out R" cabinetType="Line Source" collapsed="true" bypassed="false" installationType="Flown" verticalAngle="11.0" horizontalAngle="-40.0" bottomArrayPoint="(-0.3207450250089064, -30.647, 6.572943260004274)" frontLoad="1410.309068631551" rearLoad="662.190931368449" hangingType="0" frameName="Beam Front For VGt" reference1="(0.0, -30.0, 15.0)" reference2="(-0.9953699640159313, -30.0, 14.806519678688183)">
+        <Box index="0" type="VGt" zoneId="Out R" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="0.0" sumAngle="11.0" stackPin="false" isDirect="true"/>
+        <Box index="1" type="VGt" zoneId="Out R" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="1.0" sumAngle="10.8" stackPin="false" isDirect="true"/>
+        <Box index="2" type="VGt" zoneId="Out R" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="2.0" sumAngle="10.4" stackPin="false" isDirect="true"/>
+        <Box index="3" type="VGt" zoneId="Out R" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="2.0" sumAngle="10.0" stackPin="false" isDirect="true"/>
+        <Box index="4" type="VGt" zoneId="Out R" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="2.0" sumAngle="9.6" stackPin="false" isDirect="true"/>
+        <Box index="5" type="VGt" zoneId="Out R" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="3.0" sumAngle="8.7" stackPin="false" isDirect="true"/>
+        <Box index="6" type="VGt" zoneId="Out R" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="3.0" sumAngle="7.799999999999999" stackPin="false" isDirect="true"/>
+        <Box index="7" type="VGt" zoneId="Out R" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="3.0" sumAngle="6.899999999999999" stackPin="false" isDirect="true"/>
+        <Box index="8" type="VGt" zoneId="Out R" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="3.0" sumAngle="5.999999999999998" stackPin="false" isDirect="true"/>
+        <Box index="9" type="VGt" zoneId="Out R" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="3.0" sumAngle="5.099999999999998" stackPin="false" isDirect="true"/>
+        <Box index="10" type="VGt" zoneId="Out R" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="3.0" sumAngle="4.1999999999999975" stackPin="false" isDirect="true"/>
+        <Box index="11" type="VGt" zoneId="Out R" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="3.0" sumAngle="3.2999999999999976" stackPin="false" isDirect="true"/>
+        <Box index="12" type="VGt" zoneId="Out R" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="3.0" sumAngle="2.3999999999999977" stackPin="false" isDirect="true"/>
+        <Box index="13" type="VGt" zoneId="Out R" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="3.0" sumAngle="1.4999999999999978" stackPin="false" isDirect="true"/>
+        <Box index="14" type="VGt" zoneId="Out R" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="3.0" sumAngle="0.5999999999999978" stackPin="false" isDirect="true"/>
+        <Box index="15" type="VGt" zoneId="Out R" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="4.0" sumAngle="-0.9000000000000022" stackPin="false" isDirect="true"/>
+        <Box index="16" type="VGt" zoneId="Out R" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="3.0" sumAngle="-1.8000000000000023" stackPin="false" isDirect="true"/>
+        <Box index="17" type="VGt" zoneId="Out R" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="4.0" sumAngle="-3.3000000000000025" stackPin="false" isDirect="true"/>
+        <Box index="18" type="VGt" zoneId="Out R" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="4.0" sumAngle="-4.8000000000000025" stackPin="false" isDirect="true"/>
+        <Box index="19" type="VGt" zoneId="Out R" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="5.0" sumAngle="-7.200000000000003" stackPin="false" isDirect="true"/>
+        <Box index="20" type="VGt" zoneId="Out R" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="5.0" sumAngle="-9.600000000000003" stackPin="false" isDirect="true"/>
+        <Box index="21" type="VGt" zoneId="Out R" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="6.0" sumAngle="-13.500000000000004" stackPin="false" isDirect="true"/>
+        <Box index="22" type="VGt" zoneId="Out R" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="7.0" sumAngle="-19.500000000000004" stackPin="false" isDirect="true"/>
+        <Box index="23" type="VGt" zoneId="Out R" polarity="false:PresetFileName = VGt Cardioid V4 3.preset" displayAngle="7.0" sumAngle="-25.500000000000004" stackPin="false" isDirect="true"/>
+      </Cabinet>
+    </CabinetGroup>
+    <CabinetGroup index="2" name="Flown Subs" collapsed="false">
+      <Cabinet index="0" name="Flown Sub L" cabinetType="Sub" collapsed="true" bypassed="false" installationType="Flown" verticalAngle="0.0" horizontalAngle="30.0" bottomArrayPoint="(-4.496499999999999, 14.625, 9.712000000000007)" frontLoad="654.7897727272693" rearLoad="657.2102272727307" hangingType="0" frameName="E-Frame Sub For VGs" reference1="(-3.0, 15.0, 15.0)" reference2="(-3.528, 15.0, 15.0)">
+        <Box index="0" type="VGs" zoneId="Flown Sub L" polarity="false:PresetFileName = VGs EF66 Xo60Hz V6.1 F.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" powerColor="Brown" powerNumber="1" dataColor="Brown" dataNumber="1" analogColor="Brown" analogNumber="1" isDirect="true"/>
+        <Box index="1" type="VGs" zoneId="Flown Sub L" polarity="false:PresetFileName = VGs EF66 Xo60Hz V6.1 B.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" powerColor="Red" powerNumber="1" dataColor="Red" dataNumber="1" analogColor="Red" analogNumber="1" isDirect="true"/>
+        <Box index="2" type="VGs" zoneId="Flown Sub L" polarity="false:PresetFileName = VGs EF66 Xo60Hz V6.1 F.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" powerColor="Brown" powerNumber="2" dataColor="Brown" dataNumber="2" analogColor="Brown" analogNumber="2" isDirect="true"/>
+        <Box index="3" type="VGs" zoneId="Flown Sub L" polarity="false:PresetFileName = VGs EF66 Xo60Hz V6.1 B.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" powerColor="Red" powerNumber="2" dataColor="Red" dataNumber="2" analogColor="Red" analogNumber="2" isDirect="true"/>
+        <Box index="4" type="VGs" zoneId="Flown Sub L" polarity="false:PresetFileName = VGs EF66 Xo60Hz V6.1 F.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" powerColor="Brown" powerNumber="3" dataColor="Brown" dataNumber="3" analogColor="Brown" analogNumber="3" isDirect="true"/>
+        <Box index="5" type="VGs" zoneId="Flown Sub L" polarity="false:PresetFileName = VGs EF66 Xo60Hz V6.1 B.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" powerColor="Red" powerNumber="3" dataColor="Red" dataNumber="3" analogColor="Red" analogNumber="3" isDirect="true"/>
+        <Box index="6" type="VGs" zoneId="Flown Sub L" polarity="false:PresetFileName = VGs EF66 Xo60Hz V6.1 F.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" powerColor="Brown" powerNumber="4" dataColor="Brown" dataNumber="4" analogColor="Brown" analogNumber="4" isDirect="true"/>
+        <Box index="7" type="VGs" zoneId="Flown Sub L" polarity="false:PresetFileName = VGs EF66 Xo60Hz V6.1 B.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" powerColor="Red" powerNumber="4" dataColor="Red" dataNumber="4" analogColor="Red" analogNumber="4" isDirect="true"/>
+        <Box index="8" type="VGs" zoneId="Flown Sub L" polarity="false:PresetFileName = VGs EF66 Xo60Hz V6.1 F.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" powerColor="Orange" powerNumber="1" dataColor="Orange" dataNumber="1" analogColor="Orange" analogNumber="1" isDirect="true"/>
+        <Box index="9" type="VGs" zoneId="Flown Sub L" polarity="false:PresetFileName = VGs EF66 Xo60Hz V6.1 B.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" powerColor="Yellow" powerNumber="1" dataColor="Yellow" dataNumber="1" analogColor="Yellow" analogNumber="1" isDirect="true"/>
+        <Box index="10" type="VGs" zoneId="Flown Sub L" polarity="false:PresetFileName = VGs EF66 Xo60Hz V6.1 F.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" powerColor="Orange" powerNumber="2" dataColor="Orange" dataNumber="2" analogColor="Orange" analogNumber="2" isDirect="true"/>
+        <Box index="11" type="VGs" zoneId="Flown Sub L" polarity="false:PresetFileName = VGs EF66 Xo60Hz V6.1 B.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" powerColor="Yellow" powerNumber="2" dataColor="Yellow" dataNumber="2" analogColor="Yellow" analogNumber="2" isDirect="true"/>
+        <Box index="12" type="VGs" zoneId="Flown Sub L" polarity="false:PresetFileName = VGs EF66 Xo60Hz V6.1 F.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" powerColor="Orange" powerNumber="3" dataColor="Orange" dataNumber="3" analogColor="Orange" analogNumber="3" isDirect="true"/>
+        <Box index="13" type="VGs" zoneId="Flown Sub L" polarity="false:PresetFileName = VGs EF66 Xo60Hz V6.1 B.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" powerColor="Yellow" powerNumber="3" dataColor="Yellow" dataNumber="3" analogColor="Yellow" analogNumber="3" isDirect="true"/>
+        <Box index="14" type="VGs" zoneId="Flown Sub L" polarity="false:PresetFileName = VGs EF66 Xo60Hz V6.1 F.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" powerColor="Orange" powerNumber="4" dataColor="Orange" dataNumber="4" analogColor="Orange" analogNumber="4" isDirect="true"/>
+        <Box index="15" type="VGs" zoneId="Flown Sub L" polarity="false:PresetFileName = VGs EF66 Xo60Hz V6.1 B.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" powerColor="Yellow" powerNumber="4" dataColor="Yellow" dataNumber="4" analogColor="Yellow" analogNumber="4" isDirect="true"/>
+        <Box index="16" type="VGs" zoneId="Flown Sub L" polarity="false:PresetFileName = VGs EF66 Xo60Hz V6.1 F.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" powerColor="Green" powerNumber="1" dataColor="Green" dataNumber="1" analogColor="Green" analogNumber="1" isDirect="true"/>
+        <Box index="17" type="VGs" zoneId="Flown Sub L" polarity="false:PresetFileName = VGs EF66 Xo60Hz V6.1 B.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" powerColor="Blue" powerNumber="1" dataColor="Blue" dataNumber="1" analogColor="Blue" analogNumber="1" isDirect="true"/>
+      </Cabinet>
+      <Cabinet index="1" name="Flown Sub L_m" cabinetType="Sub" collapsed="true" bypassed="false" installationType="Flown" verticalAngle="0.0" horizontalAngle="-30.0" bottomArrayPoint="(-4.496499999999999, -15.375, 9.712000000000007)" frontLoad="654.7897727272693" rearLoad="657.2102272727307" hangingType="0" frameName="E-Frame Sub For VGs" reference1="(-3.0, -15.0, 15.0)" reference2="(-3.528, -15.0, 15.0)">
+        <Box index="0" type="VGs" zoneId="Flown Sub L_m" polarity="false:PresetFileName = VGs EF66 Xo60Hz V6.1 F.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" isDirect="true"/>
+        <Box index="1" type="VGs" zoneId="Flown Sub L_m" polarity="false:PresetFileName = VGs EF66 Xo60Hz V6.1 B.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" isDirect="true"/>
+        <Box index="2" type="VGs" zoneId="Flown Sub L_m" polarity="false:PresetFileName = VGs EF66 Xo60Hz V6.1 F.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" isDirect="true"/>
+        <Box index="3" type="VGs" zoneId="Flown Sub L_m" polarity="false:PresetFileName = VGs EF66 Xo60Hz V6.1 B.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" isDirect="true"/>
+        <Box index="4" type="VGs" zoneId="Flown Sub L_m" polarity="false:PresetFileName = VGs EF66 Xo60Hz V6.1 F.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" isDirect="true"/>
+        <Box index="5" type="VGs" zoneId="Flown Sub L_m" polarity="false:PresetFileName = VGs EF66 Xo60Hz V6.1 B.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" isDirect="true"/>
+        <Box index="6" type="VGs" zoneId="Flown Sub L_m" polarity="false:PresetFileName = VGs EF66 Xo60Hz V6.1 F.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" isDirect="true"/>
+        <Box index="7" type="VGs" zoneId="Flown Sub L_m" polarity="false:PresetFileName = VGs EF66 Xo60Hz V6.1 B.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" isDirect="true"/>
+        <Box index="8" type="VGs" zoneId="Flown Sub L_m" polarity="false:PresetFileName = VGs EF66 Xo60Hz V6.1 F.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" isDirect="true"/>
+        <Box index="9" type="VGs" zoneId="Flown Sub L_m" polarity="false:PresetFileName = VGs EF66 Xo60Hz V6.1 B.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" isDirect="true"/>
+        <Box index="10" type="VGs" zoneId="Flown Sub L_m" polarity="false:PresetFileName = VGs EF66 Xo60Hz V6.1 F.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" isDirect="true"/>
+        <Box index="11" type="VGs" zoneId="Flown Sub L_m" polarity="false:PresetFileName = VGs EF66 Xo60Hz V6.1 B.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" isDirect="true"/>
+        <Box index="12" type="VGs" zoneId="Flown Sub L_m" polarity="false:PresetFileName = VGs EF66 Xo60Hz V6.1 F.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" isDirect="true"/>
+        <Box index="13" type="VGs" zoneId="Flown Sub L_m" polarity="false:PresetFileName = VGs EF66 Xo60Hz V6.1 B.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" isDirect="true"/>
+        <Box index="14" type="VGs" zoneId="Flown Sub L_m" polarity="false:PresetFileName = VGs EF66 Xo60Hz V6.1 F.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" isDirect="true"/>
+        <Box index="15" type="VGs" zoneId="Flown Sub L_m" polarity="false:PresetFileName = VGs EF66 Xo60Hz V6.1 B.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" isDirect="true"/>
+        <Box index="16" type="VGs" zoneId="Flown Sub L_m" polarity="false:PresetFileName = VGs EF66 Xo60Hz V6.1 F.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" isDirect="true"/>
+        <Box index="17" type="VGs" zoneId="Flown Sub L_m" polarity="false:PresetFileName = VGs EF66 Xo60Hz V6.1 B.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" isDirect="true"/>
+      </Cabinet>
+    </CabinetGroup>
+    <CabinetGroup index="3" name="Ground Subs" collapsed="false">
+      <Cabinet index="0" name="Ground Subs" cabinetType="Sub Array" collapsed="true" bypassed="false" installationType="Stack" verticalAngle="0.0" horizontalAngle="0.0" bottomArrayPoint="(0.0, 25.875, 0.569)" frontLoad="70.91995490417136" rearLoad="71.08004509582864" hangingType="0" frameName="No Frame For VGs" reference1="(0.0, 26.25, 0.0)" reference2="(-0.887, 26.25, 0.0)">
+        <Column index="0" name="1">
+          <Box index="0" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+          <Box index="1" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+        </Column>
+        <Column index="1" name="2">
+          <Box index="0" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+          <Box index="1" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+        </Column>
+        <Column index="2" name="3">
+          <Box index="0" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+          <Box index="1" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+        </Column>
+        <Column index="3" name="4">
+          <Box index="0" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+          <Box index="1" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+        </Column>
+        <Column index="4" name="5">
+          <Box index="0" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+          <Box index="1" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+        </Column>
+        <Column index="5" name="6">
+          <Box index="0" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+          <Box index="1" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+        </Column>
+        <Column index="6" name="7">
+          <Box index="0" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+          <Box index="1" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+        </Column>
+        <Column index="7" name="8">
+          <Box index="0" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+          <Box index="1" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+        </Column>
+        <Column index="8" name="9">
+          <Box index="0" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+          <Box index="1" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+        </Column>
+        <Column index="9" name="10">
+          <Box index="0" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+          <Box index="1" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+        </Column>
+        <Column index="10" name="11">
+          <Box index="0" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+          <Box index="1" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+        </Column>
+        <Column index="11" name="12">
+          <Box index="0" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+          <Box index="1" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+        </Column>
+        <Column index="12" name="13">
+          <Box index="0" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+          <Box index="1" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+        </Column>
+        <Column index="13" name="14">
+          <Box index="0" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+          <Box index="1" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+        </Column>
+        <Column index="14" name="15">
+          <Box index="0" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+          <Box index="1" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+        </Column>
+        <Column index="15" name="16">
+          <Box index="0" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+          <Box index="1" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+        </Column>
+        <Column index="16" name="17">
+          <Box index="0" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+          <Box index="1" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+        </Column>
+        <Column index="17" name="18">
+          <Box index="0" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+          <Box index="1" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+        </Column>
+        <Column index="18" name="19">
+          <Box index="0" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+          <Box index="1" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+        </Column>
+        <Column index="19" name="20">
+          <Box index="0" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+          <Box index="1" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+        </Column>
+        <Column index="20" name="21">
+          <Box index="0" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+          <Box index="1" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+        </Column>
+        <Column index="21" name="22">
+          <Box index="0" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+          <Box index="1" type="VGs" zoneId="Ground Subs" polarity="false:PresetFileName = VGs Xo60Hz V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false"/>
+        </Column>
+      </Cabinet>
+    </CabinetGroup>
+    <CabinetGroup index="4" name="Front Fills" collapsed="true">
+      <Cabinet index="0" name="FF 5" cabinetType="Line Source" collapsed="true" bypassed="false" installationType="Stack" verticalAngle="0.0" horizontalAngle="0.0" bottomArrayPoint="(0.016, 3.7359999999999998, 1.514)" frontLoad="15.236294416243656" rearLoad="19.463705583756344" hangingType="0" frameName="No Frame For CS-7" reference1="(0.0, 4.0, 1.5)" reference2="(-0.394, 4.0, 1.545)">
+        <Box index="0" type="CS 7" zoneId="FF 5" polarity="false:PresetFileName = CS7 V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" isDirect="true"/>
+        <Box index="1" type="CS 7" zoneId="FF 5" polarity="false:PresetFileName = CS7 V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" isDirect="true"/>
+      </Cabinet>
+      <Cabinet index="1" name="FF 1" cabinetType="Line Source" collapsed="true" bypassed="false" installationType="Stack" verticalAngle="0.0" horizontalAngle="0.0" bottomArrayPoint="(0.016, 25.848000000000003, 1.514)" frontLoad="15.236294416243656" rearLoad="19.463705583756344" hangingType="0" frameName="No Frame For CS-7" reference1="(0.0, 26.112000000000002, 1.5)" reference2="(-0.394, 26.112000000000002, 1.545)">
+        <Box index="0" type="CS 7" zoneId="FF 1" polarity="false:PresetFileName = CS7 V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" isDirect="true"/>
+        <Box index="1" type="CS 7" zoneId="FF 1" polarity="false:PresetFileName = CS7 V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" isDirect="true"/>
+      </Cabinet>
+      <Cabinet index="2" name="FF 2" cabinetType="Line Source" collapsed="true" bypassed="false" installationType="Stack" verticalAngle="0.0" horizontalAngle="0.0" bottomArrayPoint="(0.016, 20.320000000000004, 1.514)" frontLoad="15.236294416243656" rearLoad="19.463705583756344" hangingType="0" frameName="No Frame For CS-7" reference1="(0.0, 20.584000000000003, 1.5)" reference2="(-0.394, 20.584000000000003, 1.545)">
+        <Box index="0" type="CS 7" zoneId="FF 2" polarity="false:PresetFileName = CS7 V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" isDirect="true"/>
+        <Box index="1" type="CS 7" zoneId="FF 2" polarity="false:PresetFileName = CS7 V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" isDirect="true"/>
+      </Cabinet>
+      <Cabinet index="3" name="FF 3" cabinetType="Line Source" collapsed="true" bypassed="false" installationType="Stack" verticalAngle="0.0" horizontalAngle="0.0" bottomArrayPoint="(0.016, 14.792000000000002, 1.514)" frontLoad="15.236294416243656" rearLoad="19.463705583756344" hangingType="0" frameName="No Frame For CS-7" reference1="(0.0, 15.056000000000001, 1.5)" reference2="(-0.394, 15.056000000000001, 1.545)">
+        <Box index="0" type="CS 7" zoneId="FF 3" polarity="false:PresetFileName = CS7 V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" isDirect="true"/>
+        <Box index="1" type="CS 7" zoneId="FF 3" polarity="false:PresetFileName = CS7 V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" isDirect="true"/>
+      </Cabinet>
+      <Cabinet index="4" name="FF 4" cabinetType="Line Source" collapsed="true" bypassed="false" installationType="Stack" verticalAngle="0.0" horizontalAngle="0.0" bottomArrayPoint="(0.016, 9.264000000000001, 1.514)" frontLoad="15.236294416243656" rearLoad="19.463705583756344" hangingType="0" frameName="No Frame For CS-7" reference1="(0.0, 9.528, 1.5)" reference2="(-0.394, 9.528, 1.545)">
+        <Box index="0" type="CS 7" zoneId="FF 4" polarity="false:PresetFileName = CS7 V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" isDirect="true"/>
+        <Box index="1" type="CS 7" zoneId="FF 4" polarity="false:PresetFileName = CS7 V6.1.preset" displayAngle="0.0" sumAngle="0.0" stackPin="false" isDirect="true"/>
+      </Cabinet>
+    </CabinetGroup>
+  </CabinetGroups>
+</MasterXML>
